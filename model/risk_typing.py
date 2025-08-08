@@ -6,10 +6,10 @@ def classify_risk_type(precipitacion, temperatura, nivel_rio):
     Devuelve ('flood' | 'drought' | 'none', scores_dict)
     Reglas simples con umbrales ajustables para demo.
     """
-    # --- Umbrales demo (ajusta para tu pitch) ---
+    # --- Umbrales demo 
     UMB_FLOOD_PRECIP = 40.0     # mm en 24h
     UMB_FLOOD_RIVER  = 5.0      # m
-    UMB_DROUGHT_PRECIP = 5.0    # mm en 24h
+    UMB_DROUGHT_PRECIP = 4.0    # mm en 24h
     UMB_DROUGHT_TEMP   = 32.0   # °C
 
     # Scores lineales (mezclan señales)
